@@ -1,5 +1,5 @@
 def login(username, password):
-    if username == "admin":
+    if username and password:
         return True
     else:
         return False
